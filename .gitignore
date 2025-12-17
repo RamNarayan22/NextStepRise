@@ -4,6 +4,7 @@
 /node_modules
 /.pnp
 .pnp.*
+.env.local
 .yarn/*
 !.yarn/patches
 !.yarn/plugins
@@ -42,3 +43,5 @@ next-env.d.ts
 
 # clerk configuration (can include secrets)
 /.clerk/
+
+.env.local

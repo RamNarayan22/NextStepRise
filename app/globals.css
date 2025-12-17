@@ -3,10 +3,20 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* Prague Font */
+@font-face {
+  font-family: 'Prague';
+  src: url('https://fonts.cdnfonts.com/css/prague') format('woff2');
+}
+
+.font-prague {
+  font-family: 'Prague', serif;
+}
 
 @theme inline {
   --font-game: var(--font-game);
   --font-inter: var(--font-inter);
+  --font-prague: var(--font-prague);
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);
